@@ -75,6 +75,8 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'portofolio.wsgi.application'
 
+# gunakan https:// untuk trailing urlnya
+CSRF_TRUSTED_ORIGINS = ["https://pws.cs.ui.ac.id/abraham.imanuel/myportofolio"]
 
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
